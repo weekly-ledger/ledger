@@ -1,0 +1,16 @@
+{
+ "ledger": "weekly-ledger",
+ "entry_version": "2",
+ "claim": "unaltered since captured on this date",
+ "frame_run_id": "bcgw-frame-2026-11-23T13-00-01-001Z",
+ "production_date": "2026-11-23",
+ "manifest_sha256": "d35fdcc277e92102a89b1585c125b9b17eecaec7f05cf70b9cb1829910aace69",
+ "deterministic_payload_hash": "63b458532246ed47b03a49bbfea9426b326d58f682b675d6796b1914a7ff6e41",
+ "digicert_response_sha256": "c56ccd3ae1c9f2bf7ccba14ca4e986f7258a821f5e6c0e52063c82676fdbbff0",
+ "digicert_gen_time": "2026-11-23T13:12:06Z",
+ "tree": "rfc9162-sha256",
+ "leaf": "sha256 of the capture bytes, as listed in the frame manifest snapshot_index, in its order",
+ "leaf_count": 100,
+ "merkle_root": "4ac3c20b2372bdd936bd164edc198d11fd5a9f1d966465013febd1b7b187ae63",
+ "prev_entry_sha256": "4ca7bd299b4eb84dcb96be641f5abc8e2b1b6f24a2ad44e28539919cd9a81ddf"
+}
