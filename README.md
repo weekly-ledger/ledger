@@ -64,3 +64,19 @@ Every entry so far covers BC Geographic Warehouse captures only. If other source
 The ledger's keeper holds, buys and spends no cryptocurrency. OpenTimestamps anchors only a 32-byte fingerprint, as a second witness that does not expire. Both time-stamping services used are free and public.
 
 Entries are added once a week and are never altered or removed. A correction would be a new entry, never a change to an old one.
+
+## Added 2026-12-13: the evidence index of 2026-10-19
+
+Beside the weekly entries stands one earlier record: the keeper's index of its evidence store, time-stamped by DigiCert on 2026-10-19 at 23:40:46 UTC. That index lists 671 captures, taken between 2026-05-23 and 2026-10-19 from sources including British Columbia government geospatial data (the BC Geographic Warehouse), the federal Impact Assessment Registry, British Columbia mineral assessment reports, published legal instruments, and company news releases distributed by a newswire.
+
+| File | What it is |
+|---|---|
+| `index/2026-10-19.json` | The record: the index's SHA-256 (`index_sha256`), its build time, the number of captures, the first and last capture times, the DigiCert receipt's SHA-256 and signing time, and a Merkle root over the captures' SHA-256 |
+| `index/2026-10-19.tsr` | DigiCert's RFC 3161 time-stamp over the index file |
+| `ots/index-2026-10-19.json.ots` | An OpenTimestamps proof over the record, added once it carries a Bitcoin block attestation |
+
+**What the record claims:** each listed capture existed, unaltered, by the time of that stamp. It makes no claim about when each was captured beyond the times the index lists.
+
+**How it differs from the weekly entries:** it is not part of the weekly chain. Its tree is built exactly as above, its leaves being the captures' SHA-256 in ascending order, none repeated. The index itself is not published. Without it, a reader can verify the receipt and the record's fingerprint of the index, but cannot recompute the root from the 671 captures. An inclusion proof for a capture you hold is available on request, as for the weekly entries.
+
+**To check it:** `openssl ts -verify -digest <index_sha256> -in index/2026-10-19.tsr -CAfile <your trust store>` prints `Verification: OK`; the receipt chains to the same DigiCert root as the weekly receipts.

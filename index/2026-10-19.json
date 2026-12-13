@@ -1,0 +1,17 @@
+{
+ "ledger": "weekly-ledger",
+ "record_version": "1",
+ "kind": "evidence-index",
+ "claim": "each listed capture existed, unaltered, by the time of this stamp",
+ "index_sha256": "55a7cbf9988adabf0063618b6903541b5165abf59af68afbf62dfafcc127ffae",
+ "index_built_at": "2026-10-19T23:28:18.324Z",
+ "capture_count": 671,
+ "first_captured_at": "2026-05-23T14:06:17.989Z",
+ "last_captured_at": "2026-10-19T22:00:01.157Z",
+ "digicert_response_sha256": "c603d65ac264552adb9d74303fd2846f3b394332850e6776cc1f0b874d667798",
+ "digicert_gen_time": "2026-10-19T23:40:46Z",
+ "tree": "rfc9162-sha256",
+ "leaf": "sha256 of each capture's content, as listed in the index, ascending",
+ "leaf_count": 671,
+ "merkle_root": "9590115545c0bc4f3c6628592eddf3a5af8ac25e1ea4a35104e481855ae2e98a"
+}
